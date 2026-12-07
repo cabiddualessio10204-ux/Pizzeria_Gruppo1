@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pizzeria bella Napoli</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #fff;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0b2a35, #1b4b57 50%, #0b2a35);
+  }
+  .te-wrapper { max-width: 760px; margin: 0 auto; padding: 2rem 1rem; }
+
+  /* Intestazione */
+  .te-header {
+    background: #fff;
+    color: #1b6e8a;
+    font-style: italic;
+    font-size: 1.6rem;
+    padding: 1rem 1.5rem;
+    border-radius: 6px 6px 0 0;
+    display: flex;
+    align-items: center;
+    gap: .6rem;
+  }
+
+  /* Menu a schede */
+  .te-tabs {
+    display: flex;
+    background: rgba(0, 0, 0, .65);
+    border-radius: 0 0 6px 6px;
+    margin-bottom: 1.5rem;
+  }
+  .te-tab {
+    flex: 1;
+    text-align: center;
+    padding: .8rem 0;
+    color: #fff;
+    background: none;
+    border: 0;
+    font: inherit;
+    cursor: pointer;
+  }
+  .te-tab.active { outline: 2px solid #f0c24b; outline-offset: -6px; }
+
+  /* Sezioni */
+  .te-tab-content { display: none; }
+  .te-tab-content.active { display: block; }
+
+  /* Elenco degli item */
+  .te-list { display: flex; flex-direction: column; gap: 1rem; }
+  .te-list-item {
+    display: flex;
+    background: rgba(0, 0, 0, .7);
+    border-radius: 6px;
+    overflow: hidden;
+  }
+  .te-list-item-img { width: 130px; height: 100px; object-fit: cover; }
+  .te-list-item-text { flex: 1; padding: .8rem 1rem; }
+  .te-black-bg { background: rgba(0, 0, 0, .55); }
+  .te-list-item-name {
+    margin: 0 0 .3rem;
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.1rem;
+  }
+  .te-list-item-price { color: #f0c24b; }
+  .te-list-item-description { margin: 0; color: #ddd; font-size: .95rem; }
+</style>
+</head>
+<body>
+<div class="te-wrapper">
+
+  <header class="te-header">
+    <span>&#9749;</span> Pizzeria bella Napoli
+  </header>
+
+  <nav class="te-tabs">
+    <button class="te-tab active" data-target="pizze">Pizze</button>
+    <button class="te-tab" data-target="dolci">Dolci</button>
+    <button class="te-tab" data-target="bevande">Bevande</button>
+  </nav>
+
+  <!-- ========== MENU PIZZE (sviluppatore A) ========== -->
+  <div id="pizze" class="te-tab-content active">
+    <div class="te-list">
+
+      <!-- Inserire qui gli item delle pizze -->
+
+    </div>
+  </div>
+  <!-- ========== FINE MENU PIZZE ========== -->
+
+  <!-- ========== MENU DOLCI (sviluppatore B) ========== -->
+  <div id="dolci" class="te-tab-content">
+    <div class="te-list">
+
+      <!-- Inserire qui gli item dei dolci -->
+
+    </div>
+  </div>
+  <!-- ========== FINE MENU DOLCI ========== -->
+
+  <!-- ========== MENU BEVANDE (sviluppatore C) ========== -->
+  <div id="bevande" class="te-tab-content">
+    <div class="te-list">
+
+      <!-- Esempio di riga di menu: copiare e modificare per aggiungere un item -->
+      <div class="te-list-item">
+        <img src="img/espresso.png" alt="Image" class="te-list-item-img">
+        <div class="te-black-bg te-list-item-text">
+          <h4 class="te-list-item-name">Caffè Espresso <span class="te-list-item-price">€2.50</span></h4>
+          <p class="te-list-item-description">Miscela arabica di qualità superiore.</p>
+        </div>
+      </div>
+
+      <!-- Inserire qui gli altri item delle bevande -->
+
+    </div>
+  </div>
+  <!-- ========== FINE MENU BEVANDE ========== -->
+
+</div>
+
+<script>
+  // Cambio scheda del menu
+  document.querySelectorAll('.te-tab').forEach(function (tab) {
+    tab.addEventListener('click', function () {
+      document.querySelectorAll('.te-tab, .te-tab-content').forEach(function (el) {
+        el.classList.remove('active');
+      });
+      tab.classList.add('active');
+      document.getElementById(tab.dataset.target).classList.add('active');
+    });
+  });
+</script>
+</body>
+</html>
