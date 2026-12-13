@@ -1,142 +1,144 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pizzeria bella Napoli</title>
-<style>
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    font-family: "Segoe UI", Arial, sans-serif;
-    color: #fff;
-    min-height: 100vh;
-    background: linear-gradient(135deg, #0b2a35, #1b4b57 50%, #0b2a35);
-  }
-  .te-wrapper { max-width: 760px; margin: 0 auto; padding: 2rem 1rem; }
-
-  /* Intestazione */
-  .te-header {
-    background: #fff;
-    color: #1b6e8a;
-    font-style: italic;
-    font-size: 1.6rem;
-    padding: 1rem 1.5rem;
-    border-radius: 6px 6px 0 0;
-    display: flex;
-    align-items: center;
-    gap: .6rem;
-  }
-
-  /* Menu a schede */
-  .te-tabs {
-    display: flex;
-    background: rgba(0, 0, 0, .65);
-    border-radius: 0 0 6px 6px;
-    margin-bottom: 1.5rem;
-  }
-  .te-tab {
-    flex: 1;
-    text-align: center;
-    padding: .8rem 0;
-    color: #fff;
-    background: none;
-    border: 0;
-    font: inherit;
-    cursor: pointer;
-  }
-  .te-tab.active { outline: 2px solid #f0c24b; outline-offset: -6px; }
-
-  /* Sezioni */
-  .te-tab-content { display: none; }
-  .te-tab-content.active { display: block; }
-
-  /* Elenco degli item */
-  .te-list { display: flex; flex-direction: column; gap: 1rem; }
-  .te-list-item {
-    display: flex;
-    background: rgba(0, 0, 0, .7);
-    border-radius: 6px;
-    overflow: hidden;
-  }
-  .te-list-item-img { width: 130px; height: 100px; object-fit: cover; }
-  .te-list-item-text { flex: 1; padding: .8rem 1rem; }
-  .te-black-bg { background: rgba(0, 0, 0, .55); }
-  .te-list-item-name {
-    margin: 0 0 .3rem;
-    display: flex;
-    justify-content: space-between;
-    font-size: 1.1rem;
-  }
-  .te-list-item-price { color: #f0c24b; }
-  .te-list-item-description { margin: 0; color: #ddd; font-size: .95rem; }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pizzeria Othoca Visions - I Nostri Menù</title>
+  <link rel="stylesheet" href="stile.css">
 </head>
 <body>
-<div class="te-wrapper">
+  <div class="striscia-sardegna"></div>
 
-  <header class="te-header">
-    <span>&#9749;</span> Pizzeria bella Napoli
+  <header class="intestazione-sito">
+    <div class="contenuto-intestazione">
+      <div class="gruppo-marchio">
+        <div class="bandiera-sardegna" title="Bandiera della Sardegna">
+          <span class="croce-orizzontale"></span>
+          <span class="croce-verticale"></span>
+          <span class="moro m-alto-sx"><span class="benda"></span></span>
+          <span class="moro m-alto-dx"><span class="benda"></span></span>
+          <span class="moro m-basso-sx"><span class="benda"></span></span>
+          <span class="moro m-basso-dx"><span class="benda"></span></span>
+        </div>
+        <a href="index.html" class="logo-marchio">
+          <img src="img/logo-othoca.png" alt="Logo Pizzeria Othoca Visions" class="icona-marchio">
+          <div class="testo-marchio">
+            <span class="nome-marchio">Pizzeria Othoca Visions</span>
+            <span class="sottotitolo-marchio">Forno a Legna &amp; Sapori di Sardegna</span>
+          </div>
+        </a>
+      </div>
+      <nav class="menu-principale">
+        <a href="index.html" class="voce-menu attivo">Menù</a>
+        <a href="pizze.html" class="voce-menu">Pizze</a>
+        <a href="dolci.html" class="voce-menu">Dolci</a>
+        <a href="bevande.html" class="voce-menu">Bevande</a>
+      </nav>
+    </div>
   </header>
 
-  <nav class="te-tabs">
-    <button class="te-tab active" data-target="pizze">Pizze</button>
-    <button class="te-tab" data-target="dolci">Dolci</button>
-    <button class="te-tab" data-target="bevande">Bevande</button>
-  </nav>
-
-  <!-- ========== MENU PIZZE (sviluppatore A) ========== -->
-  <div id="pizze" class="te-tab-content active">
-    <div class="te-list">
-
-      <!-- Inserire qui gli item delle pizze -->
-
+  <section class="fascia-apertura">
+    <div class="contenuto-apertura">
+      <span class="occhiello-apertura">Oristano &bull; Lievitazione 48 Ore &bull; Tradizione Sarda</span>
+      <h1>I Nostri Menù</h1>
+      <p class="testo-apertura">Seleziona una categoria per aprire la carta dedicata: pizze con materie prime di Sardegna cotte nel forno a legna, dolci tipici isolani, birre sarde, vini DOC e caffetteria.</p>
+      <div class="pulsanti-rapidi">
+        <a href="pizze.html" class="pulsante-rapido">Vai alle Pizze</a>
+        <a href="dolci.html" class="pulsante-rapido">Vai ai Dolci</a>
+        <a href="bevande.html" class="pulsante-rapido">Vai alle Bevande</a>
+      </div>
     </div>
-  </div>
-  <!-- ========== FINE MENU PIZZE ========== -->
+  </section>
 
-  <!-- ========== MENU DOLCI (sviluppatore B) ========== -->
-  <div id="dolci" class="te-tab-content">
-    <div class="te-list">
+  <main class="contenitore">
+    <section class="griglia-categorie">
+      <a href="pizze.html" class="scheda-categoria">
+        <div class="immagine-categoria">
+          <img src="img/pizza1.png" alt="Pizze Sarde e Classiche">
+          <span class="etichetta-categoria">Forno a Legna</span>
+        </div>
+        <div class="corpo-categoria">
+          <h2>Menù Pizze</h2>
+          <p>Dalla Margherita classica e dalla Bufalina DOP alle specialità dell'Oristanese con bottarga di Cabras, salsiccia sarda e Bue Rosso, in formato Classica o Maxi.</p>
+          <div class="piede-categoria">
+            <span class="conteggio-piatti">9 Pizze + Aggiunte</span>
+            <span class="invito-scheda">Apri Menù &rarr;</span>
+          </div>
+        </div>
+      </a>
 
-      <!-- Inserire qui gli item dei dolci -->
+      <a href="dolci.html" class="scheda-categoria">
+        <div class="immagine-categoria">
+          <img src="img/dolce1.png" alt="Dolci Tipici Sardi">
+          <span class="etichetta-categoria">Pasticceria Sarda</span>
+        </div>
+        <div class="corpo-categoria">
+          <h2>Menù Dolci</h2>
+          <p>Seadas calde con miele di corbezzolo, pardulas allo zafferano, pabassinus e mustazzolus oristanesi accanto al tiramisù espresso della casa.</p>
+          <div class="piede-categoria">
+            <span class="conteggio-piatti">7 Dolci della Casa</span>
+            <span class="invito-scheda">Apri Menù &rarr;</span>
+          </div>
+        </div>
+      </a>
 
-    </div>
-  </div>
-  <!-- ========== FINE MENU DOLCI ========== -->
+      <a href="bevande.html" class="scheda-categoria">
+        <div class="immagine-categoria">
+          <img src="img/bevande1.png" alt="Caffetteria e Bevande Sarde">
+          <span class="etichetta-categoria">Bar, Birre &amp; Vini</span>
+        </div>
+        <div class="corpo-categoria">
+          <h2>Menù Bevande</h2>
+          <p>Caffè espresso, birre sarde alla spina e artigianali, Vernaccia di Oristano, Vermentino, Cannonau, chinotto, mirto e acque sorgive.</p>
+          <div class="piede-categoria">
+            <span class="conteggio-piatti">11 Proposte Bar</span>
+            <span class="invito-scheda">Apri Menù &rarr;</span>
+          </div>
+        </div>
+      </a>
+    </section>
 
-  <!-- ========== MENU BEVANDE (sviluppatore C) ========== -->
-  <div id="bevande" class="te-tab-content">
-    <div class="te-list">
-
-      <!-- Esempio di riga di menu: copiare e modificare per aggiungere un item -->
-      <div class="te-list-item">
-        <img src="img/espresso.png" alt="Image" class="te-list-item-img">
-        <div class="te-black-bg te-list-item-text">
-          <h4 class="te-list-item-name">Caffè Espresso <span class="te-list-item-price">€2.50</span></h4>
-          <p class="te-list-item-description">Miscela arabica di qualità superiore.</p>
+    <section class="riquadro-informativo">
+      <div class="testo-informativo">
+        <h2>Impasto a Maturazione Lenta e Ingredienti del Sinis</h2>
+        <p>Ogni panetto matura lentamente per 48 ore con grano selezionato e viene condito con eccellenze del territorio oristanese e della Sardegna prima della cottura su pietra refrattaria.</p>
+      </div>
+      <div class="legenda-formati">
+        <div class="scheda-formato">
+          <span class="titolo-formato">Formato Classica</span>
+          <span class="descrizione-formato">30 cm &bull; Ideale per 1 persona</span>
+        </div>
+        <div class="scheda-formato">
+          <span class="titolo-formato">Formato Maxi</span>
+          <span class="descrizione-formato">45 cm &bull; Per 2 o 3 persone</span>
         </div>
       </div>
+    </section>
+  </main>
 
-      <!-- Inserire qui gli altri item delle bevande -->
-
+  <footer class="piede-sito">
+    <div class="contenuto-piede">
+      <div class="colonna-piede">
+        <h3>Pizzeria Othoca Visions</h3>
+        <p>Via Bonn 12, Zona Industriale, 09170 Oristano (OR) &bull; Aperto dal Martedì alla Domenica, 12:00 - 15:00 e 19:00 - 23:30.</p>
+        <p>Indicazioni allergeni: comunicare sempre al personale eventuali intolleranze alimentari prima dell'ordine.</p>
+      </div>
+      <div class="colonna-piede">
+        <h3>Categorie Menù</h3>
+        <ul class="collegamenti-piede">
+          <li><a href="index.html">Pagina Principale</a></li>
+          <li><a href="pizze.html">Menù Pizze</a></li>
+          <li><a href="dolci.html">Menù Dolci</a></li>
+          <li><a href="bevande.html">Menù Bevande</a></li>
+        </ul>
+      </div>
+      <div class="colonna-piede">
+        <h3>Legenda Scelte</h3>
+        <p>Frutta a guscio: contiene mandorle o noci</p>
+        <p>100% Arabica: miscela selezionata</p>
+        <p>Analcolica: bevanda senza alcol</p>
+      </div>
     </div>
-  </div>
-  <!-- ========== FINE MENU BEVANDE ========== -->
-
-</div>
-
-<script>
-  // Cambio scheda del menu
-  document.querySelectorAll('.te-tab').forEach(function (tab) {
-    tab.addEventListener('click', function () {
-      document.querySelectorAll('.te-tab, .te-tab-content').forEach(function (el) {
-        el.classList.remove('active');
-      });
-      tab.classList.add('active');
-      document.getElementById(tab.dataset.target).classList.add('active');
-    });
-  });
-</script>
+  </footer>
 </body>
 </html>
