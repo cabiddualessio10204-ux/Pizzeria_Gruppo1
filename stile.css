@@ -1,0 +1,717 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Georgia", "Palatino Linotype", "Book Antiqua", serif;
+  background-color: #fbf9f5;
+  color: #262322;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.striscia-sardegna {
+  height: 5px;
+  width: 100%;
+  background: linear-gradient(
+    90deg,
+    #da321c 0%,
+    #da321c 33.33%,
+    #ffffff 33.33%,
+    #ffffff 66.66%,
+    #2b2929 66.66%,
+    #2b2929 100%
+  );
+}
+
+.intestazione-sito {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e7dfd3;
+}
+
+.contenuto-intestazione {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 14px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.gruppo-marchio {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.logo-marchio {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.icona-marchio {
+  width: 46px;
+  height: 46px;
+  object-fit: contain;
+  border-radius: 50%;
+  display: block;
+  flex-shrink: 0;
+}
+
+.testo-marchio {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.nome-marchio {
+  font-size: 25px;
+  font-weight: bold;
+  letter-spacing: 0.3px;
+  color: #221f1e;
+}
+
+.sottotitolo-marchio {
+  font-family: "Segoe UI", "Trebuchet MS", sans-serif;
+  font-size: 11px;
+  letter-spacing: 1.9px;
+  text-transform: uppercase;
+  color: #da321c;
+  font-weight: bold;
+}
+
+.bandiera-sardegna {
+  position: relative;
+  width: 48px;
+  height: 30px;
+  background-color: #ffffff;
+  border: 1px solid #d7cfc2;
+  border-radius: 4px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.croce-orizzontale {
+  position: absolute;
+  top: 12px;
+  left: 0;
+  width: 100%;
+  height: 6px;
+  background-color: #da321c;
+}
+
+.croce-verticale {
+  position: absolute;
+  top: 0;
+  left: 21px;
+  width: 6px;
+  height: 100%;
+  background-color: #da321c;
+}
+
+.moro {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background-color: #2b2929;
+  border-radius: 50%;
+}
+
+.benda {
+  position: absolute;
+  top: 2px;
+  left: 1px;
+  width: 7px;
+  height: 2px;
+  background-color: #ffffff;
+  display: block;
+}
+
+.m-alto-sx {
+  top: 2px;
+  left: 6px;
+}
+
+.m-alto-dx {
+  top: 2px;
+  right: 6px;
+}
+
+.m-basso-sx {
+  bottom: 2px;
+  left: 6px;
+}
+
+.m-basso-dx {
+  bottom: 2px;
+  right: 6px;
+}
+
+.menu-principale {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.voce-menu {
+  font-family: "Segoe UI", "Trebuchet MS", sans-serif;
+  font-size: 13px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  padding: 9px 18px;
+  border-radius: 999px;
+  color: #4a433f;
+  border: 1px solid transparent;
+}
+
+.voce-menu:hover {
+  color: #da321c;
+  border-color: #e6ddd0;
+  background-color: #faf6ee;
+}
+
+.voce-menu.attivo {
+  background-color: #da321c;
+  color: #ffffff;
+}
+
+.fascia-apertura {
+  background-color: #f4efe6;
+  border-bottom: 1px solid #e6ddd0;
+  padding: 54px 24px 48px 24px;
+  text-align: center;
+}
+
+.contenuto-apertura {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.occhiello-apertura {
+  display: inline-block;
+  font-family: "Segoe UI", "Trebuchet MS", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2.2px;
+  text-transform: uppercase;
+  color: #2b2929;
+  background-color: #ffffff;
+  border: 1px solid #e2d8c9;
+  padding: 6px 16px;
+  border-radius: 999px;
+  margin-bottom: 16px;
+}
+
+.fascia-apertura h1 {
+  margin: 0 0 14px 0;
+  font-size: 44px;
+  font-weight: normal;
+  font-style: italic;
+  color: #221f1e;
+}
+
+.testo-apertura {
+  margin: 0 auto 30px auto;
+  font-size: 18px;
+  color: #59514b;
+  max-width: 630px;
+}
+
+.pulsanti-rapidi {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.pulsante-rapido {
+  font-family: "Segoe UI", "Trebuchet MS", sans-serif;
+  font-size: 13px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  padding: 11px 24px;
+  background-color: #ffffff;
+  color: #2b2929;
+  border: 1px solid #d9cfbf;
+  border-radius: 999px;
+}
+
+.pulsante-rapido:hover {
+  background-color: #2b2929;
+  border-color: #2b2929;
+  color: #ffffff;
+}
+
+.contenitore {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 50px 24px 76px 24px;
+}
+
+.griglia-categorie {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  margin-bottom: 54px;
+}
+
+.scheda-categoria {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  border: 1px solid #e9e0d3;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 18px rgba(43, 41, 41, 0.04);
+}
+
+.scheda-categoria:hover {
+  border-color: #da321c;
+  box-shadow: 0 10px 24px rgba(43, 41, 41, 0.09);
+}
+
+.immagine-categoria {
+  position: relative;
+  height: 230px;
+  background-color: #efe8dc;
+  overflow: hidden;
+}
+
+.immagine-categoria img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.etichetta-categoria {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  font-family: "Segoe UI", "Trebuchet MS", sans-serif;
+  font-size: 11px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background-color: #ffffff;
+  color: #2b2929;
+  border: 1px solid #e2d8c9;
+}
+
+.corpo-categoria {
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.corpo-categoria h2 {
+  margin: 0 0 10px 0;
+  font-size: 27px;
+  font-weight: normal;
+  color: #221f1e;
+}
+
+.corpo-categoria p {
+  margin: 0 0 22px 0;
+  font-size: 15.5px;
+  color: #5e554e;
+  flex: 1;
+}
+
+.piede-categoria {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 16px;
+  border-top: 1px solid #f1eadf;
+  font-family: "Segoe UI", "Trebuchet MS", sans-serif;
+  font-size: 12.5px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1.1px;
+}
+
+.conteggio-piatti {
+  color: #7e7369;
+}
+
+.invito-scheda {
+  color: #da321c;
+}
+
+.riquadro-informativo {
+  background-color: #ffffff;
+  border: 1px solid #e9e0d3;
+  border-left: 4px solid #da321c;
+  border-radius: 10px;
+  padding: 26px 30px;
+  margin-bottom: 46px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.testo-informativo {
+  flex: 1;
+  min-width: 260px;
+}
+
+.testo-informativo h2 {
+  margin: 0 0 6px 0;
+  font-size: 23px;
+  font-weight: normal;
+  color: #221f1e;
+}
+
+.testo-informativo p {
+  margin: 0;
+  font-size: 15.5px;
+  color: #5b524b;
+}
+
+.legenda-formati {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.scheda-formato {
+  background-color: #faf6ee;
+  border: 1px solid #e6dccb;
+  border-radius: 8px;
+  padding: 12px 18px;
+  min-width: 170px;
+}
+
+.titolo-formato {
+  display: block;
+  font-family: "Segoe UI", "Trebuchet MS", sans-serif;
+  font-size: 11.5px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1.3px;
+  color: #da321c;
+  margin-bottom: 3px;
+}
+
+.descrizione-formato {
+  font-size: 14.5px;
+  color: #3d3733;
+}
+
+.barra-percorso {
+  margin-bottom: 26px;
+  font-family: "Segoe UI", "Trebuchet MS", sans-serif;
+  font-size: 13px;
+  color: #746960;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.collegamento-ritorno {
+  color: #da321c;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.9px;
+}
+
+.collegamento-ritorno:hover {
+  text-decoration: underline;
+}
+
+.intestazione-sezione {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding-bottom: 12px;
+  margin: 0 0 26px 0;
+  border-bottom: 2px solid #2b2929;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.intestazione-sezione h2 {
+  margin: 0;
+  font-size: 29px;
+  font-weight: normal;
+  color: #221f1e;
+}
+
+.sottotitolo-sezione {
+  font-family: "Segoe UI", "Trebuchet MS", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1.4px;
+  color: #da321c;
+}
+
+.griglia-evidenza {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+  margin-bottom: 54px;
+}
+
+.scheda-piatto-foto {
+  background-color: #ffffff;
+  border: 1px solid #e9e0d3;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 16px rgba(43, 41, 41, 0.04);
+}
+
+.scheda-piatto-foto:hover {
+  border-color: #d6c8b4;
+  box-shadow: 0 10px 24px rgba(43, 41, 41, 0.08);
+}
+
+.scheda-piatto-foto img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  display: block;
+}
+
+.corpo-scheda-piatto {
+  padding: 22px 24px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.testa-scheda-piatto {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.testa-scheda-piatto h3 {
+  margin: 0;
+  font-size: 21px;
+  font-weight: bold;
+  color: #221f1e;
+}
+
+.etichetta-prezzo {
+  font-family: "Segoe UI", "Trebuchet MS", sans-serif;
+  font-size: 15.5px;
+  font-weight: bold;
+  color: #da321c;
+  white-space: nowrap;
+}
+
+.descrizione-piatto {
+  margin: 0 0 16px 0;
+  font-size: 15.5px;
+  color: #5d544d;
+  flex: 1;
+}
+
+.dettagli-piatto {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding-top: 12px;
+  border-top: 1px solid #f1eadf;
+  font-family: "Segoe UI", "Trebuchet MS", sans-serif;
+  font-size: 12px;
+  flex-wrap: wrap;
+}
+
+.etichetta-nota {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background-color: #edf4f7;
+  color: #1f5c70;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+}
+
+.etichetta-nota.frutta-guscio {
+  background-color: #fdf3e7;
+  color: #9e5a16;
+}
+
+.prezzo-doppio {
+  color: #635952;
+  font-weight: bold;
+}
+
+.griglia-elenco-menu {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px 26px;
+  margin-bottom: 52px;
+}
+
+.scheda-riga-menu {
+  background-color: #ffffff;
+  border: 1px solid #e9e0d3;
+  border-radius: 10px;
+  padding: 20px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 2px 10px rgba(43, 41, 41, 0.03);
+}
+
+.testa-riga-menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 14px;
+  margin-bottom: 6px;
+}
+
+.testa-riga-menu h3 {
+  margin: 0;
+  font-size: 19.5px;
+  font-weight: bold;
+  color: #221f1e;
+}
+
+.descrizione-riga-menu {
+  margin: 0 0 14px 0;
+  font-size: 15px;
+  color: #5e554e;
+}
+
+.prezzi-riga-menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: "Segoe UI", "Trebuchet MS", sans-serif;
+  font-size: 12px;
+  color: #6e645c;
+  padding-top: 11px;
+  border-top: 1px solid #f1eadf;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.riquadro-aggiunte {
+  background-color: #ffffff;
+  border: 1px solid #e9e0d3;
+  border-radius: 12px;
+  padding: 28px 30px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+.colonna-aggiunte h3 {
+  margin: 0 0 10px 0;
+  font-size: 20px;
+  color: #da321c;
+  border-bottom: 1px solid #f0e8da;
+  padding-bottom: 8px;
+}
+
+.colonna-aggiunte p {
+  margin: 0;
+  font-size: 15.5px;
+  color: #524a44;
+  line-height: 1.75;
+}
+
+.piede-sito {
+  background-color: #2b2929;
+  color: #ebe4da;
+  padding: 44px 24px;
+  border-top: 4px solid #da321c;
+}
+
+.contenuto-piede {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 32px;
+}
+
+.colonna-piede h3 {
+  margin: 0 0 12px 0;
+  font-size: 20px;
+  font-weight: normal;
+  color: #ffffff;
+}
+
+.colonna-piede p {
+  margin: 0 0 8px 0;
+  font-family: "Segoe UI", "Trebuchet MS", sans-serif;
+  font-size: 14px;
+  color: #cfc6ba;
+}
+
+.collegamenti-piede {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", "Trebuchet MS", sans-serif;
+  font-size: 14px;
+}
+
+.collegamenti-piede li {
+  margin-bottom: 8px;
+}
+
+.collegamenti-piede a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+@media (max-width: 900px) {
+  .griglia-categorie,
+  .griglia-evidenza {
+    grid-template-columns: 1fr;
+  }
+
+  .griglia-elenco-menu,
+  .riquadro-aggiunte,
+  .contenuto-piede {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .contenuto-intestazione {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .gruppo-marchio {
+    justify-content: center;
+  }
+
+  .fascia-apertura h1 {
+    font-size: 34px;
+  }
+}
