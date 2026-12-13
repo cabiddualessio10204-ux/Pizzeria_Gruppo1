@@ -1,0 +1,51 @@
+{
+  "locale": "Pizzeria Othoca Visions",
+  "citta": "Oristano",
+  "categoria": "Dolci",
+  "immagineCategoria": "img/dolce1.png",
+  "inEvidenza": [
+    {
+      "id": 1,
+      "nome": "Seadas al Miele",
+      "prezzo": 6.0,
+      "descrizione": "Sfoglia sottile di pasta violada ripiena di formaggio fresco acidulo al limone, fritta dorata e servita calda con miele sardo.",
+      "immagine": "img/dolce2.png"
+    },
+    {
+      "id": 2,
+      "nome": "Tiramisù",
+      "prezzo": 6.0,
+      "descrizione": "Savoiardi artigianali imbevuti nel caffè espresso, crema soffice al mascarpone, cacao amaro e fogliolina di menta.",
+      "immagine": "img/dolce3.png"
+    },
+    {
+      "id": 3,
+      "nome": "Pardulas Sarde",
+      "prezzo": 5.0,
+      "descrizione": "Cestini di semola ripieni di ricotta fresca di pecora, zafferano di Sardegna e scorza grattugiata di arancia e limone.",
+      "immagine": "img/dolce4.png"
+    }
+  ],
+  "altriDolci": [
+    {
+      "nome": "Pabassinus di Oristano",
+      "prezzo": 5.0,
+      "fruttaAGuscio": true
+    },
+    {
+      "nome": "Mustazzolus (Mostaccioli Oristanesi)",
+      "prezzo": 4.5,
+      "fruttaAGuscio": false
+    },
+    {
+      "nome": "Torta Sarda alle Mandorle",
+      "prezzo": 5.5,
+      "fruttaAGuscio": true
+    },
+    {
+      "nome": "Pizza Dolce Ricotta e Miele",
+      "prezzo": 9.5,
+      "fruttaAGuscio": false
+    }
+  ]
+}
