@@ -1,0 +1,74 @@
+{
+  "locale": "Pizzeria Othoca Visions",
+  "citta": "Oristano",
+  "categoria": "Pizze",
+  "immagineCategoria": "img/pizza1.png",
+  "formati": {
+    "classica": "30 cm",
+    "maxi": "45 cm"
+  },
+  "inEvidenza": [
+    {
+      "id": 1,
+      "nome": "Pizza Margherita",
+      "prezzoClassica": 10.0,
+      "prezzoMaxi": 18.5,
+      "descrizione": "Polpa di pomodoro, mozzarella fior di latte, basilico fresco e olio extravergine d'oliva sardo DOP.",
+      "immagine": "img/pizza2.png"
+    },
+    {
+      "id": 2,
+      "nome": "Pizza Diavola Sarda",
+      "prezzoClassica": 11.5,
+      "prezzoMaxi": 21.5,
+      "descrizione": "Pomodoro, fior di latte, salame piccante, peperoncino e olive nere sarde denocciolate.",
+      "immagine": "img/pizza3.png"
+    },
+    {
+      "id": 3,
+      "nome": "Pizza Bufalina DOP",
+      "prezzoClassica": 13.0,
+      "prezzoMaxi": 24.0,
+      "descrizione": "Pomodoro San Marzano DOP schiacciato a mano, bocconcini di mozzarella di bufala campana DOP aggiunta in uscita e basilico fresco.",
+      "immagine": "img/pizza4.png"
+    }
+  ],
+  "altrePizze": [
+    {
+      "nome": "Marinara Antica",
+      "prezzoClassica": 8.5,
+      "prezzoMaxi": 15.5,
+      "nota": "Ricetta classica"
+    },
+    {
+      "nome": "Oristanese (Bottarga e Carciofi)",
+      "prezzoClassica": 14.5,
+      "prezzoMaxi": 27.0,
+      "nota": "Speciale del Sinis"
+    },
+    {
+      "nome": "Salsiccia Sarda e Pecorino",
+      "prezzoClassica": 13.0,
+      "prezzoMaxi": 24.0,
+      "nota": "Tradizione isolana"
+    },
+    {
+      "nome": "Quattro Formaggi Sardi",
+      "prezzoClassica": 12.5,
+      "prezzoMaxi": 23.0,
+      "nota": "Formaggi dell'isola"
+    },
+    {
+      "nome": "Campidanese allo Zafferano",
+      "prezzoClassica": 13.5,
+      "prezzoMaxi": 25.0,
+      "nota": "Ricetta tipica"
+    },
+    {
+      "nome": "Bue Rosso e Rucola",
+      "prezzoClassica": 15.0,
+      "prezzoMaxi": 28.0,
+      "nota": "Presidio locale"
+    }
+  ]
+}
