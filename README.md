@@ -3,5 +3,7 @@ Lavoro di gruppo di: Responsabile del progetto: Alessio Cabiddu Colleghi: Gabrie
 
 -DIVISIONE DEL LAVORO:
 Menu bevande: Filippo
+
 Menu Dolci: Macis
+
 Menu Pizze: Cabiddu
