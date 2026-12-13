@@ -1,0 +1,74 @@
+{
+  "locale": "Pizzeria Othoca Visions",
+  "citta": "Oristano",
+  "categoria": "Bevande",
+  "immagineCategoria": "img/bevanda1.png",
+  "inEvidenza": [
+    {
+      "id": 1,
+      "nome": "Caffè Espresso",
+      "prezzo": 2.0,
+      "descrizione": "Miscela arabica di qualità superiore, tostata lentamente con crema densa e aroma intenso.",
+      "tag": "100% Arabica",
+      "immagine": "img/bevanda2.png"
+    },
+    {
+      "id": 2,
+      "nome": "Birra Chiara Sarda (Ichnusa)",
+      "prezzo": 5.0,
+      "descrizione": "Birra chiara non filtrata della Sardegna spillata dal fusto, gusto pieno, morbido e schiuma compatta.",
+      "tag": "Spina 40 cl",
+      "immagine": "img/bevanda3.png"
+    },
+    {
+      "id": 3,
+      "nome": "Chinotto o Spuma",
+      "prezzo": 3.5,
+      "descrizione": "Bibita tradizionale rinfrescante con estratti di agrumi ed erbe mediterranee servita fredda in vetro.",
+      "tag": "Analcolica",
+      "immagine": "img/bevanda4.png"
+    }
+  ],
+  "altreBevande": [
+    {
+      "nome": "Birra Artigianale Ambrata Sarda",
+      "prezzo": 5.5,
+      "tipo": "Birra"
+    },
+    {
+      "nome": "Vernaccia di Oristano DOC",
+      "prezzo": 6.5,
+      "tipo": "Vino DOC"
+    },
+    {
+      "nome": "Vermentino di Sardegna DOC",
+      "prezzo": 6.0,
+      "tipo": "Vino DOC"
+    },
+    {
+      "nome": "Cannonau di Sardegna DOC",
+      "prezzo": 6.5,
+      "tipo": "Vino DOC"
+    },
+    {
+      "nome": "Acqua di Sorgente Sarda",
+      "prezzo": 2.5,
+      "tipo": "Analcolica"
+    },
+    {
+      "nome": "Limonata o Aranciata di Sardegna",
+      "prezzo": 3.8,
+      "tipo": "Analcolica"
+    },
+    {
+      "nome": "Mirto Rosso di Sardegna",
+      "prezzo": 4.0,
+      "tipo": "Digestivo"
+    },
+    {
+      "nome": "Filu 'e Ferru Tradizionale",
+      "prezzo": 4.5,
+      "tipo": "Digestivo"
+    }
+  ]
+}
